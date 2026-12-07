@@ -33,53 +33,8 @@ a {
     text-decoration: none;
 }
 
-/* =========================
-   2. Header och navigation
-========================= */
-
-header {
-    background-color: var(--dark);
-    color: var(--white);
-    padding: 20px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-.logo {
-    font-size: 1.8rem;
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
-.main-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 30px;
-}
-
-.main-nav a {
-    color: var(--white);
-    font-size: 1rem;
-    transition: color 0.3s;
-}
-
-.main-nav a:hover {
-    color: var(--accent);
-}
-
-/* =========================
-   3. Gemensamma sektioner
-========================= */
-
 main {
     min-height: 70vh;
-}
-
-section {
-    padding: 60px 8%;
 }
 
 h1, h2, h3 {
@@ -100,51 +55,243 @@ p {
     margin-bottom: 18px;
 }
 
+section {
+    padding: 60px 8%;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+}
+
 /* =========================
-   4. Sidhuvud för undersidor
+   2. Sidhuvud och meny
 ========================= */
 
-.page-header {
+.site-header {
     background-color: var(--dark);
     color: var(--white);
-    text-align: center;
-    padding: 80px 8%;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-.page-header h1 {
+.logo img {
+    width: 180px;
+    height: auto;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.main-nav a {
     color: var(--white);
+    font-size: 1rem;
+    transition: color 0.3s;
 }
 
-.page-header p {
-    max-width: 650px;
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: var(--accent);
+}
+
+/* =========================
+   3. Startsida
+========================= */
+
+.hero {
+    background-color: var(--dark);
+    color: var(--white);
+    padding: 110px 8%;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 750px;
     margin: 0 auto;
 }
 
+.hero h1 {
+    color: var(--white);
+    font-size: 3.5rem;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--white);
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #a65330;
+}
+
 /* =========================
-   5. Innehåll
+   4. Företag och personal
 ========================= */
 
-.content-section {
+.about,
+.staff-content {
     max-width: 1100px;
     margin: 0 auto;
 }
 
-.content-section ul {
-    padding-left: 25px;
-    margin-bottom: 25px;
+.staff-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 25px;
 }
 
-.content-section li {
-    margin-bottom: 10px;
+.staff-card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.staff-card p {
+    margin-bottom: 0;
 }
 
 /* =========================
-   6. Kontaktformulär
+   5. Produkter
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card h3,
+.product-card p {
+    margin: 15px 20px 0;
+}
+
+/* =========================
+   6. Nyheter
+========================= */
+
+.page-intro {
+    background-color: var(--dark);
+    color: var(--white);
+    text-align: center;
+    padding: 75px 8%;
+}
+
+.page-intro h1 {
+    color: var(--white);
+}
+
+.page-intro p {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.news-list {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.news-card {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 30px;
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 35px;
+}
+
+.news-card img {
+    width: 100%;
+    height: 100%;
+    min-height: 230px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 25px 25px 25px 0;
+}
+
+.news-content h2 {
+    font-size: 1.6rem;
+}
+
+.news-content p:last-child {
+    margin-bottom: 0;
+}
+
+.news-date {
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   7. Senaste nyheter
+========================= */
+
+.news-preview {
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.news-preview a {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* =========================
+   8. Kontaktformulär
 ========================= */
 
 .contact-form {
     max-width: 650px;
     margin: 30px auto;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 8px;
 }
 
 .contact-form label {
@@ -183,27 +330,31 @@ p {
 }
 
 /* =========================
-   7. Footer
+   9. Sidfot
 ========================= */
 
-footer {
+.site-footer {
     background-color: var(--dark);
     color: var(--white);
     text-align: center;
     padding: 25px 8%;
 }
 
-footer p {
-    margin: 0;
+.site-footer p {
+    margin: 0 0 8px;
+}
+
+.site-footer a {
+    color: var(--accent);
 }
 
 /* =========================
-   8. Responsiv design
+   10. Responsiv design
 ========================= */
 
 @media (max-width: 768px) {
 
-    header {
+    .site-header {
         flex-direction: column;
         text-align: center;
     }
@@ -218,6 +369,14 @@ footer p {
         padding: 40px 6%;
     }
 
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
     h1 {
         font-size: 2.2rem;
     }
@@ -226,15 +385,40 @@ footer p {
         font-size: 1.7rem;
     }
 
-    .page-header {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .staff-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card img {
+        height: 250px;
+    }
+
+    .news-card {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .news-card img {
+        height: 230px;
+    }
+
+    .news-content {
+        padding: 25px;
+    }
+
+    .page-intro {
         padding: 55px 6%;
     }
 }
 
 @media (max-width: 480px) {
 
-    .logo {
-        font-size: 1.5rem;
+    .logo img {
+        width: 150px;
     }
 
     .main-nav ul {
@@ -245,7 +429,11 @@ footer p {
         font-size: 0.9rem;
     }
 
-    h1 {
-        font-size: 1.9rem;
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .contact-form {
+        padding: 20px;
     }
 }
