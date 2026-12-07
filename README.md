@@ -44,4 +44,4 @@ Projektet versionshanteras med Git och GitHub.
 
 Länk till den färdiga webbplatsen:
 
-** LÄNK **
+** [LÄNK TILL WEBBPLATS](https://t-880.github.io/Lab4.1/) **
